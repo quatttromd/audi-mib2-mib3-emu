@@ -13,7 +13,7 @@ This repository covers multiple MIB generations, each with its own emulation and
 ### Supported Platforms
 
 * **MIB2 / MHI2:** Based on [`mlb-evo/qemu`](https://github.com), running inside WSL2 (Windows Subsystem for Linux) with Ubuntu to emulate the native NVIDIA Tegra 3 / QNX / OpenGL ES environment.
-* **MIB3:** Web-based Angular/HTML5 frontend rendered in Chromium on embedded Yocto Linux, which can be inspected locally in VS Code via `index.html`.
+* **MIB3:** Web-based Angular/HTML5 frontend rendered in Chromium on embedded Yocto Linux, which can be inspected locally in VS Code via `index.html`. (I'll add theMIB3 tutorial later on)
 
 ---
 
