@@ -14,6 +14,12 @@ This repository covers multiple MIB generations, each with its own emulation and
 
 * **MIB2 / MHI2:** Based on [`mlb-evo/qemu`](https://github.com), running inside WSL2 (Windows Subsystem for Linux) with Ubuntu to emulate the native NVIDIA Tegra 3 / QNX / OpenGL ES environment.
 * **MIB3:** Web-based Angular/HTML5 frontend rendered in Chromium on embedded Yocto Linux, which can be inspected locally in VS Code via `index.html`. (I'll add theMIB3 tutorial later on)
+* The supported profiles are specific firmware trains, not every update for a brand:
+
+Profile	Firmware train	MU	Controls
+audi-a3	MHI2_ER_AU37x_P5089	1326	MMI rotary controller, context keys; no touchscreen
+vw	MHI2_ER_VWG11_K3342	1427	Touchscreen and VW side keys/knobs
+porsche	MHI2_ER_POG11_K5126	1394	Touchscreen and Porsche PCM fascia
 
 ---
 
@@ -224,3 +230,6 @@ rm -rf /mnt/c/mib2/au37x.7z \
 
 * **Working Features:** Full 3D Audi MMI carousel UI, Radio/Media/Navigation/Car menu layouts, boot splash animation (`splash.canim`), and Red Engineering Menu.
 * **Limitations:** Vehicle telemetry sub-menus (TPMS, Oil Level, Lighting) show *"currently unavailable"* because no live CAN/MOST car gateway is attached.
+
+* Source and licensing
+The fork is based on iscle/qemu-mhi2, which is based on official QEMU github page. MHI2-specific and FPK1 changes are experimental and include AI-assisted work; they are not intended as upstream QEMU submissions. QEMU and third-party source retain their existing copyright and license notices; see COPYING and COPYING.LIB. Firmware and captured bootstrap data are separate from the emulator source; the source license does not grant rights to redistribute those assets.
