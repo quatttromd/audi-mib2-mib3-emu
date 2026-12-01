@@ -1,4 +1,6 @@
-# Audi-MIB2-MHI2-MIB3-Emulation-QEMU
+# Tutorial for Audi-MIB2-MHI2-MIB3-Emulation-QEMU 
+(made by me ofc, totally not with the help of ChatGPT) 
+ChatGPT was strictly used to skip reading WSL documentation and search existing ways of emulating MIB
 
 Emulation and exploration of **Audi MIB2, MHI2, and MIB3** infotainment systems. MIB2/MHI2 emulation uses QEMU with Ubuntu on WSL2, and MIB3 UI exploration uses Visual Studio Code (VS Code).
 
