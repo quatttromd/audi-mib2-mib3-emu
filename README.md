@@ -118,7 +118,7 @@ tar --zstd -xf mhi2-bootstrap-v1.tar.zst
 ### Step 5: Copy Firmware to Linux FS & Build the Emulator
 
 > [!TIP]
-> Copy `au37x.7z` from `/mnt/c/mib2/` into Ubuntu's native Linux filesystem first—reading large `.7z` archives directly over `/mnt/c/` can trigger `7z` `E_FAIL` errors.
+> Copy `au37x.7z` from `/mnt/c/mib2/` into Ubuntu's native Linux filesystem first—reading large `.7z` archives directly over `/mnt/c/` can trigger `7z` `E_FAIL` errors. (It's not required but you should do this to prevent potential errors)
 
 ```bash
 cp /mnt/c/mib2/au37x.7z "$HOME/mhi2-repro/au37x.7z"
